@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "name": "Aarav",
+        "total": 259,
+        "percentage": 86.33,
+        "grade": "A",
+        "email": "Sincere@april.biz",
+        "city": "Gwenborough"
+    },
+    {
+        "id": 2,
+        "name": "Bhavana",
+        "total": 211,
+        "percentage": 70.33,
+        "grade": "B",
+        "email": "Shanna@melissa.tv",
+        "city": "Wisokyburgh"
+    },
+    {
+        "id": 3,
+        "name": "Charan",
+        "total": 135,
+        "percentage": 45.0,
+        "grade": "C",
+        "email": "Nathan@yesenia.net",
+        "city": "McKenziehaven"
+    },
+    {
+        "id": 4,
+        "name": "Divya",
+        "total": 283,
+        "percentage": 94.33,
+        "grade": "A+",
+        "email": "Julianne.OConner@kory.org",
+        "city": "South Elvis"
+    },
+    {
+        "id": 5,
+        "name": "Eshwar",
+        "total": 185,
+        "percentage": 61.67,
+        "grade": "B",
+        "email": "Lucio_Hettinger@annie.ca",
+        "city": "Roscoeview"
+    }
+]
